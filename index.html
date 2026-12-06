@@ -1,17 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Mi Catálogo de Juegos</title>
+  <title>Mi Portal Web</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
     body { background: #0f172a; color: white; font-family: sans-serif; text-align: center; padding: 15px; margin: 0; }
     h1 { color: #38bdf8; }
+    .buscador { margin: 20px auto; max-width: 500px; display: flex; gap: 8px; }
+    input[type="text"] { flex: 1; padding: 12px; border-radius: 8px; border: none; font-size: 16px; }
+    button { padding: 12px 20px; border-radius: 8px; border: none; background: #f97316; color: white; font-weight: bold; font-size: 16px; }
     .tarjeta { background: #1e293b; padding: 15px; border-radius: 12px; margin: 20px auto; max-width: 600px; }
     iframe { width: 100%; border: none; border-radius: 8px; }
   </style>
 </head>
 <body>
-  <h1>Mi Página de Juegos</h1>
+  <h1>Mi Portal Web</h1>
+
+  <form class="buscador" action="https://duckduckgo.com" method="get" target="_blank">
+    <input type="text" name="q" placeholder="Escribe aquí para buscar...">
+    <button type="submit">Buscar</button>
+  </form>
 
   <div class="tarjeta">
     <h2>Undercard Physics Boxing</h2>
