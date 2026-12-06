@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculadora 8834</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { background: #0f172a; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    .calc { background: #1e293b; padding: 20px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); width: 260px; }
+    input { width: 100%; height: 50px; font-size: 24px; text-align: right; margin-bottom: 15px; border: none; border-radius: 8px; padding: 5px 10px; box-sizing: border-box; background: #0f172a; color: #38bdf8; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    button { height: 50px; font-size: 18px; border: none; border-radius: 8px; background: #334155; color: white; font-weight: bold; }
+    button:active { background: #38bdf8; color: #0f172a; }
+    .op { background: #0284c7; }
+    .eq { background: #10b981; grid-column: span 2; }
+  </style>
+</head>
+<body>
+  <div class="calc">
+    <input type="text" id="res" readonly>
+    <div class="grid">
+      <button onclick="res.value=''" class="op">C</button>
+      <button onclick="res.value=res.value.slice(0,-1)" class="op">←</button>
+      <button onclick="res.value+='/'" class="op">÷</button>
+      <button onclick="res.value+='*'" class="op">×</button>
+      <button onclick="res.value+='7'">7</button>
+      <button onclick="res.value+='8'">8</button>
+      <button onclick="res.value+='9'">9</button>
+      <button onclick="res.value+='-'" class="op">-</button>
+      <button onclick="res.value+='4'">4</button>
+      <button onclick="res.value+='5'">5</button>
+      <button onclick="res.value+='6'">6</button>
+      <button onclick="res.value+='+'" class="op">+</button>
+      <button onclick="res.value+='1'">1</button>
+      <button onclick="res.value+='2'">2</button>
+      <button onclick="res.value+='3'">3</button>
+      <button onclick="res.value+='.'">.</button>
+      <button onclick="res.value+='0'">0</button>
+      <button onclick="try{res.value=eval(res.value)}catch{res.value='Error'}" class="eq">=</button>
+    </div>
+  </div>
+</body>
+</html>
